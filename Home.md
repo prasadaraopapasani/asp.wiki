@@ -18,4 +18,8 @@ Welcome to the asp wiki!
 
 ### add webpack.config.js file. webpack folder essentially runs in the node environment and not the browser. Therefore we can write vanilla js code here.
 
+### add index.html and index.js  files 
+### run the commands 
+> npm run dev 
+ 
 
